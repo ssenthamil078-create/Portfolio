@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[89836,["/Portfolio/_next/static/chunks/5e676e23e1282004.js"],"ViewportBoundary"]
+4:I[89836,["/Portfolio/_next/static/chunks/5e676e23e1282004.js"],"MetadataBoundary"]
+5:"$Sreact.suspense"
+7:I[76629,["/Portfolio/_next/static/chunks/5e676e23e1282004.js"],"IconMark"]
+0:{"buildId":"nZ4NP-NMwcMUU4ejGLubc","rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":"$@3"}],["$","div",null,{"hidden":true,"children":["$","$L4",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":"$@6"}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"loading":null,"isPartial":false}
+3:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+6:[["$","title","0",{"children":"Sendhamil Selvan R — Data Analyst"}],["$","meta","1",{"name":"description","content":"Transforming complex data into clear, actionable insights. Portfolio of Sendhamil Selvan R — Data Analyst & AI & Data Science Student."}],["$","link","2",{"rel":"icon","href":"/Portfolio/icon-light-32x32.png","media":"(prefers-color-scheme: light)"}],["$","link","3",{"rel":"icon","href":"/Portfolio/icon-dark-32x32.png","media":"(prefers-color-scheme: dark)"}],["$","link","4",{"rel":"icon","href":"/Portfolio/icon.svg","type":"image/svg+xml"}],["$","link","5",{"rel":"apple-touch-icon","href":"/Portfolio/apple-icon.png"}],["$","$L7","6",{}]]
